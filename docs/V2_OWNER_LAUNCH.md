@@ -1,6 +1,6 @@
 # Draw Me One V2 — owner launch checklist
 
-The portfolio is already live; commissions remain closed. All 14 independent implementation items passed as of November 27, 2026. This is a practical checklist for the artist and site owner, not another feature roadmap. Do not use historical V1 launch instructions for the simplified site.
+The portfolio is already live; commissions remain closed. All 14 independent implementation items verified complete again on November 28, 2026, after login recovery, owner feedback and the layout switcher. This is a practical checklist for the artist and site owner, not another feature roadmap. Do not use historical V1 launch instructions for the simplified site.
 
 ## 1. Portfolio and Artist Desk (OWNER-01)
 - Open [the live site](https://drawmeone.com/) and [Artist Desk](https://drawmeone.com/studio-admin/index.php) on a phone and computer using the existing account.
@@ -9,7 +9,7 @@ The portfolio is already live; commissions remain closed. All 14 independent imp
 - The latest production diagnostic reported zero published drawings; there is no demo art.
 
 ## 2. Artist content and payments (OWNER-02)
-- Confirm the headline and introduction, public support address (currently support@drawmeone.com), optional Instagram and TikTok profiles, and default theme.
+- Confirm the headline and introduction, public support address (currently support@drawmeone.com), optional Instagram, TikTok and Discord invite, theme, layout and default appearance.
 - Enter actual accepted payment method names and optional starting price in Payments. Leave unapproved fields blank. Agree prices and share payment instructions privately; no checkout or card data.
 - Confirm the public result. Never share passwords or bank credentials in chat or GitHub.
 
@@ -25,8 +25,8 @@ The portfolio is already live; commissions remain closed. All 14 independent imp
 
 ## 5. Controlled mail and accessibility pilot (OWNER-05)
 - Email testing is deferred at the owner's request. When resumed, explicitly authorize one fixed SMTP diagnostic to the recorded verified admin, then confirm actual inbox receipt. The existing SMTP workflow sends one message; SMTP acceptance alone is not proof of receipt.
-- Separately authorize a controlled end-to-end guest enquiry pilot, including any temporary public-intake exposure. Do not open public intake just to run the test without explicit approval; agree on a safe pilot method first. Confirm real CAPTCHA, private inbox persistence, notice delivery and email reply. Close intake again unless the final opening has been approved.
-- Review real devices and manual keyboard/assistive-technology behavior. Automated axe checks found no violations in nine tested states but are not a full accessibility certification. Use only approved test details, no real payment.
+- Separately authorize a controlled end-to-end guest enquiry pilot, including any temporary public-intake exposure. Do not open public intake just to run the test without explicit approval; agree on a safe pilot method first. Confirm the chosen public CAPTCHA policy (real challenge if enabled), private inbox persistence, notice delivery if email testing is resumed, and email reply. CAPTCHA-free submissions have passed disposable HTTP tests but not a real production pilot. Close intake again unless the final opening has been approved.
+- Review real devices and manual keyboard/assistive-technology behavior. Automated axe checks passed on the tested states, including all four layouts but are not a full accessibility certification. Use only approved test details, no real payment.
 
 ## 6. Open commissions (OWNER-06)
 Only after the preceding reviews and blockers have been addressed, explicitly authorize opening. In Artist Desk > Requests, enable Accepting commissions. Verify the public form and private inbox. Switch off whenever unavailable. Do not revive customer accounts, orders, quotes or payment management.
