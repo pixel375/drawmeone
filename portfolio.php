@@ -87,6 +87,6 @@ function dmo_directory_escape(string $value): string{return htmlspecialchars($va
 </nav>
 <?php endif; ?>
 </main>
-<footer><a href="/#portfolio">Back to the gallery</a><span>Draw Me One · Original artwork</span></footer>
+<footer><a href="/#portfolio">Back to the gallery</a><a href="/commission-terms.php">Commission terms</a><a href="/privacy.php">Privacy</a><span>Draw Me One · Original artwork</span></footer>
 </body>
 </html>

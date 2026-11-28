@@ -160,6 +160,6 @@ header('Referrer-Policy: strict-origin-when-cross-origin');
     <?php if($neighbours['next']!==null): ?><a rel="next" href="<?= dmo_artwork_page_escape(dmo_gallery_detail_url($neighbours['next'],$view,max(1,min(1000,(int)ceil(($position+1)/24))),$search)) ?>">Next drawing</a><?php else: ?><span>Last drawing</span><?php endif; ?>
   </nav>
 </main>
-<footer><a href="/#portfolio">← Back to the gallery</a><a href="/#contact">Contact</a><span>Draw Me One · Original artwork</span></footer>
+<footer><a href="/#portfolio">← Back to the gallery</a><a href="/#contact">Contact</a><a href="/commission-terms.php">Commission terms</a><a href="/privacy.php">Privacy</a><span>Draw Me One · Original artwork</span></footer>
 </body>
 </html>

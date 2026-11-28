@@ -14,14 +14,13 @@ The portfolio is already live; commissions remain closed. All 14 independent imp
 - Confirm the public result. Never share passwords or bank credentials in chat or GitHub.
 
 ## 3. Privacy and drawing rights (OWNER-03)
-- Review the [privacy notice](https://drawmeone.com/privacy.php), permitted artwork/reference use, how requests and email are handled, retention duration, deletion requests, and any pricing/cancellation/refund terms before accepting payment.
-- Archiving an enquiry is not deletion. No retention period or legal promises have been approved by the owner; do not invent them. Keep sensitive reference material out of the initial form.
+- Owner provided the basic commission terms on November 28. Public [Commission terms](https://drawmeone.com/commission-terms.php) and [Privacy notice](https://drawmeone.com/privacy.php) describe request, private quote, payment, drawing and delivery; cancellation/refund within 24 hours of receipt of payment, later refunds at artist discretion or as legally required; and buyer ownership of fully paid, delivered original work, subject to third-party rights.
+- Use the [private quote and signed delivery confirmation templates](V2_COMMISSION_TEMPLATES.md) for each sale. Obtain the artist's actual signature and customer's written acceptance; public terms alone are not a signed copyright assignment. Do not display commissioned art without buyer permission. Review applicable local legal obligations; no formal legal review or fixed retention duration has been approved.
+- Archiving an enquiry is not deletion. Keep only necessary information and respond to access/correction/deletion requests through the public contact address; consider applicable recordkeeping obligations. No automatic destructive retention rule was introduced.
 
-## 4. Independent recovery (OWNER-04)
-- Choose and authorize an independent private encrypted-backup destination (e.g. an owner-controlled cloud storage account or separate storage provider). Choose a distinct protected location for recovery key custody outside both Hostinger and the archive destination.
-- Existing [issue #1](https://github.com/pixel375/drawmeone/issues/1) and [recovery instructions](INDEPENDENT_RECOVERY_MILESTONE.md) describe the technical path. Preserve the original application key for archived V1 data separately, too. Do not send keys through chat, email, GitHub files, issues or logs.
-- Configure only approved least-privilege credentials in the GitHub environment, run the existing manual-only offsite workflow, verify ciphertext readback and independently restore into isolated infrastructure with outbound integrations disabled.
-- Approve scheduling and independent failure monitoring only after successful recovery. Local backup readiness and synthetic restore tests are not independent custody evidence.
+## 4. Independent recovery (OWNER-04 — waived)
+- Owner explicitly declined specialized offsite backup setup on November 28. Existing local encrypted backups and monitoring remain enabled. No external storage or separate key custody configured; losing the hosting account could also lose its backups. Keep original artwork copies outside the website.
+- Optional future independent recovery instructions remain in [INDEPENDENT_RECOVERY_MILESTONE.md](INDEPENDENT_RECOVERY_MILESTONE.md). Not a launch blocker; no unverified external restore claim.
 
 ## 5. Controlled mail and accessibility pilot (OWNER-05)
 - Email testing is deferred at the owner's request. When resumed, explicitly authorize one fixed SMTP diagnostic to the recorded verified admin, then confirm actual inbox receipt. The existing SMTP workflow sends one message; SMTP acceptance alone is not proof of receipt.
@@ -29,6 +28,6 @@ The portfolio is already live; commissions remain closed. All 14 independent imp
 - Review real devices and manual keyboard/assistive-technology behavior. Automated axe checks passed on the tested states, including all four layouts but are not a full accessibility certification. Use only approved test details, no real payment.
 
 ## 6. Open commissions (OWNER-06)
-Only after the preceding reviews and blockers have been addressed, explicitly authorize opening. In Artist Desk > Requests, enable Accepting commissions. Verify the public form and private inbox. Switch off whenever unavailable. Do not revive customer accounts, orders, quotes or payment management.
+Only after the remaining applicable reviews and blockers have been addressed, explicitly authorize opening. In Artist Desk > Requests, enable Accepting commissions. Verify the public form and private inbox. Switch off whenever unavailable. Do not revive customer accounts, orders, quotes or payment management.
 
 Record decisions and verification evidence in the master checklist without private contact data, secret values or real customer content. If a step fails, keep the relevant item unchecked and commission intake closed until resolved.

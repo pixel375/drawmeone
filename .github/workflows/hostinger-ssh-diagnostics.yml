@@ -19,6 +19,7 @@ on:
       - styles.css
       - studio.js
       - privacy.php
+      - commission-terms.php
       - portfolio.php
       - artwork.php
       - sitemap.php
@@ -113,7 +114,7 @@ jobs:
           done
           [[ "$stable" == "2" ]] || { echo "deployment_release=expected_files_not_stable"; exit 1; }
           echo "deployment_release=expected_files_stable"
-          for file in app/studio-v2.php api/studio.php api/admin/studio.php studio-admin/index.php privacy.php app/artwork.php app/admin.php; do
+          for file in app/studio-v2.php api/studio.php api/admin/studio.php studio-admin/index.php privacy.php commission-terms.php app/artwork.php app/admin.php; do
             php -l "$site/$file" >/dev/null
           done
           php -r 'require $argv[1]."/app/admin.php"; $db=dmo_database();if(!dmo_admin_enabled()||!dmo_admin_schema_ready($db)||!(int)$db->query("SELECT COUNT(*) FROM dmo_users WHERE role=".chr(39)."admin".chr(39)." AND account_status=".chr(39)."active".chr(39)." AND email_verified_at IS NOT NULL")->fetchColumn())exit(1);echo "v2_admin_bootstrap=ready\n";' "$site"
@@ -126,6 +127,11 @@ jobs:
           privacy=$(curl -fsS --max-time 15 -D - https://drawmeone.com/privacy.php)
           [[ "$privacy" == *'class="privacy-copy"'* && "$privacy" == *'data-public-theme'* ]] || exit 1
           grep -qi '^x-robots-tag: noindex' <<< "$privacy" || exit 1
+          terms=$(curl -fsS --max-time 15 -D - https://drawmeone.com/commission-terms.php)
+          [[ "$terms" == *'Commission terms'* && "$terms" == *'24 hours'* && "$terms" == *'full ownership'* && "$terms" == *'mandatory consumer rights'* ]] || exit 1
+          grep -qi '^x-robots-tag: noindex' <<< "$terms" || exit 1
+          [[ "$home" == *'href="/commission-terms.php"'* && "$privacy" == *'href="/commission-terms.php"'* ]] || exit 1
+          echo "v2_commission_terms=pass"
           directory=$(curl -fsS --max-time 15 https://drawmeone.com/portfolio.php)
           [[ "$directory" == *'Search or filter drawings'* && "$directory" == *'class="gallery-tools"'* ]] || exit 1
           sitemap=$(curl -fsS --max-time 15 https://drawmeone.com/sitemap.xml)

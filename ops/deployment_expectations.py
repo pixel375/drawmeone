@@ -4,7 +4,7 @@ import pathlib
 import re
 
 DEPLOYMENT_FILES = [
-    "index.html","styles.css","studio.js","privacy.php","favicon.svg",
+    "index.html","styles.css","studio.js","privacy.php","commission-terms.php","favicon.svg",
     "portfolio.php","artwork.php","sitemap.php","robots.txt","public-theme.js",
     ".htaccess","api/.htaccess","api/admin/.htaccess","api/auth/.htaccess",
     "studio-admin/index.php","studio-admin/panel.css","studio-admin/panel.js",

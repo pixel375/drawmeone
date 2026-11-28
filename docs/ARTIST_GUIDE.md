@@ -11,7 +11,7 @@ Open the [Artist Desk](https://drawmeone.com/studio-admin/index.php) and sign in
 ## Requests
 Keep Accepting commissions off until you are ready and the owner has approved opening. When on, visitors send their name, email and drawing idea without registering. Open the inbox, mark requests read, reply using your own email application, and archive handled requests. Archiving is not deletion. If a notification fails, the saved request may still be available in the inbox. Check the inbox directly.
 
-Ask for any necessary reference images by email after the initial request. Don't ask visitors to send passwords, card numbers or unnecessary sensitive details. There is no attachment upload, quote system, checkout or payment tracking on this site.
+Ask for any necessary reference images by email after the initial request. Don't ask visitors to send passwords, card numbers or unnecessary sensitive details. There is no attachment upload, automated quote system, checkout or payment tracking on this site. Send a private written quote using the [simple commission templates](V2_COMMISSION_TEMPLATES.md). Wait until payment is confirmed before drawing, then deliver the art and a signed ownership confirmation.
 
 ## Payments
 Enter only public method names and, optionally, a starting price. Agree on the final price and send payment instructions privately. Leave the fields blank if you have not decided. Do not enter account credentials or card details.
@@ -20,7 +20,7 @@ Enter only public method names and, optionally, a starting price. Agree on the f
 Edit the headline, short introduction, optional Instagram/TikTok profile links and the default light or dark appearance. Visitors can switch themes themselves. Save changes and check the public page.
 
 ## Before opening commissions
-Review the live layout, artwork rights, real contact and payment details, privacy/retention decisions, offsite backup and recovery, and a controlled delivery test. The owner must explicitly approve opening. The site is a personal gallery, not a professional order-management system.
+Review the live layout, artwork rights, real contact and payment details, the public [commission terms](https://drawmeone.com/commission-terms.php), privacy and a controlled delivery test. Independent offsite backup setup has been waived by the owner; local backups remain enabled. The owner must explicitly approve opening. The site is a personal gallery, not a professional order-management system.
 
 If something fails, avoid submitting the same action repeatedly; refresh and verify what was saved. For technical recovery, use the project's existing backup/restore procedures and contact the site administrator.
 
@@ -28,11 +28,11 @@ If something fails, avoid submitting the same action repeatedly; refresh and ver
 
 - On your phone and desktop, view the homepage, gallery, full drawing and the Artist Desk. Use real approved artwork only. Verify that private drafts never appear in the public gallery.
 - In My website and Payments, confirm the actual introduction, artist links, support email, price and payment method names. Leave undecided items blank.
-- Confirm what information should be kept and for how long, artwork and reference rights, and the terms agreed privately with customers. The existing Privacy page describes current behavior; it is not a reviewed legal policy.
-- Complete a controlled email/CAPTCHA enquiry pilot with explicit permission and arrange independent encrypted backup storage and key custody. Never use actual payment details in a test.
+- Follow the owner-approved basic commission terms: quote, payment, drawing, delivery, 24-hour cancellation/refund from payment receipt and full transferable rights to completed paid work. Use signed written confirmation for copyright transfer; preserve mandatory consumer rights and third-party rights. Keep information only as needed and respond to deletion requests; no fixed retention duration or formal legal review has been approved.
+- Complete a controlled email/enquiry pilot with explicit permission. CAPTCHA may be disabled by the artist; offsite backup setup is waived. Never use actual payment details in a test.
 - Open commissions only after the owner approves; until then leave the switch off.
 
-For the remaining launch checks, see the [V2 owner launch checklist](V2_OWNER_LAUNCH.md). All six owner decisions remain separate from the completed independent implementation.
+For the remaining launch checks, see the [V2 owner launch checklist](V2_OWNER_LAUNCH.md). Remaining owner checks remain separate from completed independent implementation; OWNER-04 is waived.
 
 ## New options
 - My website: choose Blurple, Midnight or Studio, preview dark/light appearance, then save. Turn on Discord only with a genuine invite URL; the contact area shows one link.
