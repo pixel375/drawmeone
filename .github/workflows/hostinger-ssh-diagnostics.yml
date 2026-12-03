@@ -145,7 +145,7 @@ jobs:
           curl -fsS --max-time 15 https://drawmeone.com/api/admin/status.php | php -r '$d=json_decode(stream_get_contents(STDIN),true);if(($d["admin_available"]??false)!==true||($d["captcha_required"]??null)!==false||($d["turnstile_site_key"]??null)!==null)exit(1);echo "v2_admin=available_password_only\n";'
           curl -fsS --max-time 15 -H "Cache-Control: no-cache" https://drawmeone.com/api/admin/me.php | php -r '$d=json_decode(stream_get_contents(STDIN),true);if(($d["ok"]??false)!==true||($d["authenticated"]??null)!==false)exit(1);echo "v2_admin_signed_out_session=pass\n";'
           # Compare versioned assets fetched over public HTTPS, not just disk copies.
-          for entry in "studio-admin/panel.js?v=211" "styles.css?v=211" "studio.js?v=211" "studio-admin/panel.css?v=211" "public-theme.js?v=5"; do
+          for entry in "studio-admin/panel.js?v=212" "styles.css?v=212" "studio.js?v=212" "studio-admin/panel.css?v=212" "public-theme.js?v=5"; do
             file="${entry%%\?*}"
             actual=$(curl -fsS --max-time 15 -H "Cache-Control: no-cache" "https://drawmeone.com/$entry" | sha256sum | cut -d" " -f1)
             expected=$(sha256sum "$site/$file" | cut -d" " -f1)

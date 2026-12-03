@@ -96,3 +96,6 @@ body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6}
   :root[data-layout=editorial] .home .gallery,:root[data-layout=editorial] .secondary .works{grid-template-columns:1fr;gap:14px}
   :root[data-layout=editorial] .home .hero{padding:36px 6px 24px}
 }
+
+/* Keep long configurable text and links within narrow screens. */
+.request-form label,.request-form small,.contact .socials a,.mini-page{overflow-wrap:anywhere;min-width:0}
