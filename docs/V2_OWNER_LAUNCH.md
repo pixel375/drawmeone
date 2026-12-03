@@ -2,6 +2,8 @@
 
 The portfolio is already live; commissions remain closed. All 14 independent implementation items verified complete again on November 28, 2026, after login recovery, owner feedback and the layout switcher. This is a practical checklist for the artist and site owner, not another feature roadmap. Do not use historical V1 launch instructions for the simplified site.
 
+**Active checklist:** [Section A / Section B](FINAL_PRELAUNCH.md). Complete Section A independently before the owner-side Section B; this document remains the detailed owner guide.
+
 ## 1. Portfolio and Artist Desk (OWNER-01)
 - Open [the live site](https://drawmeone.com/) and [Artist Desk](https://drawmeone.com/studio-admin/index.php) on a phone and computer using the existing account.
 - Upload a small batch of genuine, approved drawings. Verify that private drafts are invisible publicly. Publish selected drawings, check their full-image view, and verify that Make private removes a drawing from the gallery and its detail URL. Republish only approved art.

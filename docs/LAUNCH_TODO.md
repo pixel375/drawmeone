@@ -2,6 +2,10 @@
 
 Canonical checklist, replaces the completed V1 master checklist. V1 preserved on [archive/v1-commission-platform](https://github.com/pixel375/drawmeone/tree/archive/v1-commission-platform) at e5bb816. Do not revive V1 customer accounts, formal orders, quotes, proof approvals, finance or customer management. Preserve data, existing admin credentials, private image storage, SMTP and encrypted backups; do not delete historic tables or files without a reviewed recovery/retention decision.
 
+## Active final launch checklist
+
+**[Final pre-launch checklist — Sections A and B](FINAL_PRELAUNCH.md)** is the current actionable checklist. Owner authorized Section A on December 3, 2026; Section B is reserved for owner input/real-world testing. Historical development milestones below remain the evidence baseline, not additional feature work.
+
 ## Rules for every development pass
 
 - Work directly on **main**, the live production portfolio. No demo modes, mock art or design-lab UI. Public homepage is real and usable; commission intake remains closed during development. Never automatically open it.
@@ -99,3 +103,6 @@ Independent implementation is verified complete (14/14) again after the login fi
 - Owner expressly waived specialized independent offsite backup/recovery; retain existing automated encrypted Hostinger-local backups and monitoring, no provider setup, no new backup secrets, no deletion. OWNER-04 resolved as waived, not implemented. OWNER-01/02/05/06 remain owner-side. No live customer submission, payment, email or commission opening performed.
 
 - Final verification fbd41ec: DrawMeOne Source Quality — PHP and JavaScript 46160299651 success; DrawMeOne Disposable Database Integration 46160299672 success; DrawMeOne Browser UI QA — Chromium 46160299661 success; DrawMeOne Hostinger SSH — Read-only Diagnostics 46160299592 success; DrawMeOne Browser Compatibility — Firefox and WebKit 46160299582 in_progress. Hostinger confirms exact stable files, commission terms and links, password-only admin readiness, zero published artwork at probe time, closed commission gate. Chromium passed terms accessibility at 390px and 320/390/1440 widths. Disposable DB passed CAPTCHA-free request and confirmed artwork deletion, full restore. Offsite issue #1 closed not planned. OWNER-03 implementation complete (not legal certification), OWNER-04 resolved as waived; 16/20 milestones resolved, four owner tasks remain. No further independent feature work identified. Any unfinished CI must be reconciled before opening. No automatic opening, actual email, payment or artwork modification.
+
+### 2026-12-03 — Final A/B pre-launch review opened
+- Recorded all 18 independent checks and 17 owner tasks in FINAL_PRELAUNCH.md. Final fbd41ec Firefox/WebKit 46160299582 verified success. Latest production 47137454018 and local backup/freshness/alert passed. Section A now active. No owner actions or production settings changes authorized; preserve existing design and backup waiver.
