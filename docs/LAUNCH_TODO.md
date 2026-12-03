@@ -112,3 +112,5 @@ Independent implementation is verified complete (14/14) again after the login fi
 - Final A/B pass 02: disposable artwork/guest tests confirmed. Expanded public security boundaries and read-only production audit; fixed navigation fallback and theme metadata. See FINAL_PRELAUNCH.md. No owner-side action or new feature.
 
 - Final A/B pass 03: corrected production probe fully passed; all 24 design combinations at three widths across three engines verified. Database/source and 37 Chromium axe checks passed. Final admin usability refinements and actual public-browser CSP/navigation smoke added, pending latest CI. Track status in FINAL_PRELAUNCH.md.
+
+- Final A/B pass 04: release 5242def passed source, DB, full read-only production probe, actual public Chromium browser checks at 390/1440, synthetic Chromium 37 axe checks and WebKit. Firefox still running; Section A: 17/18 complete; A16 remains open until the final Firefox run finishes successfully. Do not authorize opening before that result is reconciled. See FINAL_PRELAUNCH.md for evidence and remaining owner actions. No new production code required at present. No permission to open intake or send mail inferred.

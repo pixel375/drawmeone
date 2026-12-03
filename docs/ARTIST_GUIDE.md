@@ -45,3 +45,5 @@ For the remaining launch checks, see the [V2 owner launch checklist](V2_OWNER_LA
 - If artwork cannot load, use Refresh; an unavailable library is not an empty library. Invalid website settings can be corrected and saved again without reloading. If a save cannot be confirmed, reload and verify before retrying.
 - The public gallery link remains available even if the homepage artwork service is unavailable. If commission availability cannot be checked, visitors are directed to email, not shown an unverified closed status.
 - Use [Section B of the final checklist](FINAL_PRELAUNCH.md#section-b--owner-input-or-manual-action) for actual artwork, content and controlled live testing. Do not send test payments or open intake without approval.
+
+The final pre-launch review is recorded in [FINAL_PRELAUNCH.md](FINAL_PRELAUNCH.md). Follow the practical sequence in [V2_OWNER_LAUNCH.md](V2_OWNER_LAUNCH.md) for the remaining owner decisions; no new admin workflow is needed.
