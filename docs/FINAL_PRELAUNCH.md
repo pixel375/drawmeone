@@ -6,17 +6,17 @@ Owner authorized Section A on December 3, 2026. This is the active final launch 
 
 ## Section A — Independent tasks
 
-- [ ] **A01** Perform a final public website and navigation review.
-- [ ] **A02** Verify all public links and pages work correctly.
+- [x] **A01** Perform a final public website and navigation review.
+- [x] **A02** Verify all public links and pages work correctly.
 - [ ] **A03** Review desktop and mobile layouts for visual issues.
-- [ ] **A04** Review all theme and layout combinations.
+- [x] **A04** Review all theme and layout combinations.
 - [ ] **A05** Review the Artist Desk for remaining usability issues.
 - [x] **A06** Verify artwork upload, publishing, deletion and privacy controls in the test environment.
 - [x] **A07** Verify commission request validation, spam protection and inbox functionality in the test environment.
 - [x] **A08** Review commission terms and privacy notice for consistency with website functionality.
-- [ ] **A09** Review security, permissions and private data protection.
-- [ ] **A10** Review SEO, page titles, metadata, sitemap and robots.txt.
-- [ ] **A11** Review website loading performance and image optimization.
+- [x] **A09** Review security, permissions and private data protection.
+- [x] **A10** Review SEO, page titles, metadata, sitemap and robots.txt.
+- [x] **A11** Review website loading performance and image optimization.
 - [x] **A12** Verify existing automated backups and monitoring.
 - [ ] **A13** Review error messages and unavailable-service behavior.
 - [ ] **A14** Remove unnecessary visible text, redundant controls and obsolete references.
@@ -57,3 +57,5 @@ B13: agree on a controlled pilot, including temporary exposure if needed, before
 - e9d086b verification: DrawMeOne Disposable Database Integration 47169912222: in_progress; DrawMeOne Source Quality — PHP and JavaScript 47169912177: success; DrawMeOne Browser Compatibility — Firefox and WebKit 47169912422: in_progress; DrawMeOne Browser UI QA — Chromium 47169912173: in_progress; DrawMeOne Hostinger SSH — Read-only Diagnostics 47169912104: success. Hostinger job 144480083750 confirms exact deployed files, terms, local backup readiness, zero published art and closed commissions. Source lint passed. Final A17 remains open until all Section A fixes are complete; current batch is live. No changes to owner settings or live customer data. Next: reconcile current DB/browser results and fix failures; extend production link/legacy route and security checks, review gallery loading/performance and admin UI, complete final docs. 
 
 - Pass 02: e9d086b DB 47169912222 completed successfully, including confirmed artwork deletion, CSRF/stale guards, CAPTCHA-free request persistence, honeypot, archive and closure recheck. A06/A07 verified in disposable environment. Firefox and live signed-out Chromium job passed; cumulative Chromium/WebKit matrix still being reconciled. Added public CSP and explicit private-path HTTP guards (defense in depth); expanded release manifest to include directory guards. New fixed-origin GET-only public audit measures raw response sizes and latency, checks static navigation/anchors, local assets, sitemap, noindex/security headers, invalid drawing IDs, anonymous admin denial and legacy redirect/deny. Added directory fallback link and consistent theme-color updates; no owner content changed. New release verification pending. Performance metrics are empty-gallery baseline, not proof of real artwork or customer experience.
+
+- Pass 03 reconciliation: corrected diagnostic 47171490912 passed in full, including live static navigation and anchor validation, local assets, public CSP/nosniff/frame-deny, private paths 403, anonymous admin 401, legacy redirects 302, correct 422 malformed ID/404 missing image, canonical URLs, robots and sitemap. A01/A02/A09/A10 complete within bounded review scope (not a penetration-test certification). Empty-gallery raw homepage HTML+CSS+JS+favicon approx 31.7 KB before compression; live HTML response times 115–187 ms from runner; source/DB verify optimized 840px WebP thumbnail, 1900px display variant, lazy loading, deferred JS and conditional image GET with privacy revocation. A11 independent performance review complete; actual populated-gallery/network/device performance remains B10. a038a65 DB 47171344983, source 47171345226, Chromium 47171344910 and both Firefox/WebKit jobs 47171344917 passed. All 24 designs × 3 widths × 3 engines = 216 layout checks; 37 axe checks in Chromium. A04 verified. No manual screenshot inspection claimed; actual owner-device check remains B10. Added final small Artist Desk fixes for disabled bulk actions while refreshing, clear load failure vs empty read-only library, disable request action buttons while requests are loading, concise help text. Extended real public Chromium smoke to check actual deployed scripts under CSP, theme toggle, public navigation and no overflow, capture screenshots at 390/1440. Current release CI pending; A03/A05/A13/A14/A15/A16/A17/A18 remain open until verified. No owner settings changed.

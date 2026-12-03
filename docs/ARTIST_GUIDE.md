@@ -40,3 +40,8 @@ For the remaining launch checks, see the [V2 owner launch checklist](V2_OWNER_LA
 - Requests: CAPTCHA is on by default. Visitors can retry verification or use direct contact. You may explicitly turn CAPTCHA off; tighter rate limits and a hidden spam trap remain, but bot protection is reduced. Email testing is deferred.
 
 - Page layout: choose Showcase, Gallery wall, Artist profile or Editorial independently of the color theme. The small preview shows the combination before saving. Layouts adapt to phones; visitors keep their own light/dark choice. The artwork and commission settings do not change.
+
+## Practical final checks
+- If artwork cannot load, use Refresh; an unavailable library is not an empty library. Invalid website settings can be corrected and saved again without reloading. If a save cannot be confirmed, reload and verify before retrying.
+- The public gallery link remains available even if the homepage artwork service is unavailable. If commission availability cannot be checked, visitors are directed to email, not shown an unverified closed status.
+- Use [Section B of the final checklist](FINAL_PRELAUNCH.md#section-b--owner-input-or-manual-action) for actual artwork, content and controlled live testing. Do not send test payments or open intake without approval.

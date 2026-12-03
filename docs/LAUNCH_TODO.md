@@ -110,3 +110,5 @@ Independent implementation is verified complete (14/14) again after the login fi
 - Section A first implementation batch: public fallback states, settings correction, CAPTCHA retry safety, guest errors and 24-combination browser coverage. See FINAL_PRELAUNCH.md for item-level status; do not infer full final completion from historical CI.
 
 - Final A/B pass 02: disposable artwork/guest tests confirmed. Expanded public security boundaries and read-only production audit; fixed navigation fallback and theme metadata. See FINAL_PRELAUNCH.md. No owner-side action or new feature.
+
+- Final A/B pass 03: corrected production probe fully passed; all 24 design combinations at three widths across three engines verified. Database/source and 37 Chromium axe checks passed. Final admin usability refinements and actual public-browser CSP/navigation smoke added, pending latest CI. Track status in FINAL_PRELAUNCH.md.
