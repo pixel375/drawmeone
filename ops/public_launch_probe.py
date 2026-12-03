@@ -86,7 +86,9 @@ ns={"s":"http://www.sitemaps.org/schemas/sitemap/0.9"}
 locations=[x.text for x in root.findall("s:url/s:loc",ns)]
 assert BASE+"/" in locations
 assert all(x in (BASE+"/",BASE+"/portfolio.php") or x.startswith(BASE+"/artwork.php?id=") for x in locations)
-for path in ("/artwork.php?id=0","/api/artwork.php?id=0&v=thumb"): get(path,(404,))
+get("/artwork.php?id=0",(404,))
+get("/api/artwork.php?id=0&v=thumb",(422,))
+get("/api/artwork.php?id=999999999999999999&v=thumb",(404,))
 for path in ("/.git/config","/.github/workflows/source-quality.yml","/README.md","/app/bootstrap.php","/docs/LAUNCH_TODO.md","/database/007_guest_requests.sql","/ops/deployment_expectations.py","/tests/http_artwork_contract.php","/api/auth/signup.php","/api/admin/finance.php","/assets/demo/art-01.svg"):
     get(path,(403,404))
 for path in ("/api/admin/studio.php","/api/admin/artworks.php","/api/admin/guest-requests.php","/api/admin/artwork-preview.php?id=1&v=thumb","/api/admin/security.php"):
