@@ -2,7 +2,7 @@
 
 The portfolio is already live; commissions remain closed. All 14 independent implementation items verified complete again on November 28, 2026, after login recovery, owner feedback and the layout switcher. This is a practical checklist for the artist and site owner, not another feature roadmap. Do not use historical V1 launch instructions for the simplified site.
 
-**Active checklist:** [Section A / Section B](FINAL_PRELAUNCH.md). Section A: 17/18 complete; A16 remains open until the final Firefox run finishes successfully. Do not authorize opening before that result is reconciled. This document remains the detailed owner guide.
+**Active checklist:** [Section A / Section B](FINAL_PRELAUNCH.md). Section A complete: 18/18. Section B is now active for owner preparation and authorized real-world testing; commission intake remains closed until explicit approval. This document remains the detailed owner guide.
 
 ## 1. Portfolio and Artist Desk (OWNER-01)
 - Open [the live site](https://drawmeone.com/) and [Artist Desk](https://drawmeone.com/studio-admin/index.php) on a phone and computer using the existing account.
