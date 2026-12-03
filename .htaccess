@@ -1,5 +1,11 @@
 # DrawMeOne V2: real public portfolio, retired V1 pages redirect.
 <IfModule mod_headers.c>
+  <FilesMatch "^(index\.html|portfolio\.php|artwork\.php|privacy\.php|commission-terms\.php)$">
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-Frame-Options "DENY"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+    Header always set Content-Security-Policy "default-src 'none'; base-uri 'none'; form-action 'self'; script-src 'self' https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://challenges.cloudflare.com; img-src 'self' data: https://challenges.cloudflare.com; connect-src 'self' https://challenges.cloudflare.com; frame-src https://challenges.cloudflare.com; frame-ancestors 'none'"
+  </FilesMatch>
   <FilesMatch "\.(html|json)$">
     Header set Cache-Control "no-cache, must-revalidate"
   </FilesMatch>
@@ -11,6 +17,8 @@
 </IfModule>
 <IfModule mod_rewrite.c>
   RewriteEngine On
+  # Defense in depth; application includes are unaffected by these HTTP guards.
+  RewriteRule ^(?:\.git(?:/|$)|\.github(?:/|$)|app(?:/|$)|docs(?:/|$)|database(?:/|$)|ops(?:/|$)|tests(?:/|$)|README\.md$|\.gitignore$) - [F,END,NC]
   RewriteRule ^(?:admin-preview\.html|backend-status\.(?:html|php))$ /studio-admin/index.php [R=302,END,NE,QSD]
   RewriteRule ^(?:commission-preview\.html|commission\.html|account\.html|password-reset\.html|commission-summary\.php|services\.php)$ /#contact [R=302,END,NE,QSD]
   RewriteRule ^(?:policy\.html|policy\.php)$ /privacy.php [R=302,END,NE,QSD]

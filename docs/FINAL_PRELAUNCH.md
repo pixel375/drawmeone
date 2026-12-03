@@ -11,8 +11,8 @@ Owner authorized Section A on December 3, 2026. This is the active final launch 
 - [ ] **A03** Review desktop and mobile layouts for visual issues.
 - [ ] **A04** Review all theme and layout combinations.
 - [ ] **A05** Review the Artist Desk for remaining usability issues.
-- [ ] **A06** Verify artwork upload, publishing, deletion and privacy controls in the test environment.
-- [ ] **A07** Verify commission request validation, spam protection and inbox functionality in the test environment.
+- [x] **A06** Verify artwork upload, publishing, deletion and privacy controls in the test environment.
+- [x] **A07** Verify commission request validation, spam protection and inbox functionality in the test environment.
 - [x] **A08** Review commission terms and privacy notice for consistency with website functionality.
 - [ ] **A09** Review security, permissions and private data protection.
 - [ ] **A10** Review SEO, page titles, metadata, sitemap and robots.txt.
@@ -55,3 +55,5 @@ B13: agree on a controlled pilot, including temporary exposure if needed, before
 
 - A08: source review confirms quote/payment/delivery remain private, public terms links and privacy statements match active guest fields, optional CAPTCHA, no on-site checkout/reference uploads, archive behavior and backup rotation. Production terms probe passed; actual owner policy approval/legal review remains B09. A12: backup 47084778425, alert 47084827534, freshness 47155104448 and current local-backup readiness probe 47169912104 successful. Offsite requirement remains waived.
 - e9d086b verification: DrawMeOne Disposable Database Integration 47169912222: in_progress; DrawMeOne Source Quality — PHP and JavaScript 47169912177: success; DrawMeOne Browser Compatibility — Firefox and WebKit 47169912422: in_progress; DrawMeOne Browser UI QA — Chromium 47169912173: in_progress; DrawMeOne Hostinger SSH — Read-only Diagnostics 47169912104: success. Hostinger job 144480083750 confirms exact deployed files, terms, local backup readiness, zero published art and closed commissions. Source lint passed. Final A17 remains open until all Section A fixes are complete; current batch is live. No changes to owner settings or live customer data. Next: reconcile current DB/browser results and fix failures; extend production link/legacy route and security checks, review gallery loading/performance and admin UI, complete final docs. 
+
+- Pass 02: e9d086b DB 47169912222 completed successfully, including confirmed artwork deletion, CSRF/stale guards, CAPTCHA-free request persistence, honeypot, archive and closure recheck. A06/A07 verified in disposable environment. Firefox and live signed-out Chromium job passed; cumulative Chromium/WebKit matrix still being reconciled. Added public CSP and explicit private-path HTTP guards (defense in depth); expanded release manifest to include directory guards. New fixed-origin GET-only public audit measures raw response sizes and latency, checks static navigation/anchors, local assets, sitemap, noindex/security headers, invalid drawing IDs, anonymous admin denial and legacy redirect/deny. Added directory fallback link and consistent theme-color updates; no owner content changed. New release verification pending. Performance metrics are empty-gallery baseline, not proof of real artwork or customer experience.

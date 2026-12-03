@@ -108,3 +108,5 @@ Independent implementation is verified complete (14/14) again after the login fi
 - Recorded all 18 independent checks and 17 owner tasks in FINAL_PRELAUNCH.md. Final fbd41ec Firefox/WebKit 46160299582 verified success. Latest production 47137454018 and local backup/freshness/alert passed. Section A now active. No owner actions or production settings changes authorized; preserve existing design and backup waiver.
 
 - Section A first implementation batch: public fallback states, settings correction, CAPTCHA retry safety, guest errors and 24-combination browser coverage. See FINAL_PRELAUNCH.md for item-level status; do not infer full final completion from historical CI.
+
+- Final A/B pass 02: disposable artwork/guest tests confirmed. Expanded public security boundaries and read-only production audit; fixed navigation fallback and theme metadata. See FINAL_PRELAUNCH.md. No owner-side action or new feature.

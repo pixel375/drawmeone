@@ -11,4 +11,9 @@ foreach(glob($root.'/api/*.php') as $p){$n=basename($p);if((preg_match($api,$n)=
 foreach(glob($root.'/api/admin/*.php') as $p){$n=basename($p);$allowed=in_array($n,$artist,true);if((preg_match($api,'admin/'.$n)===0)!==$allowed||(preg_match($admin,$n)===0)!==$allowed)throw new RuntimeException('Unexpected admin route: '.$n);}
 foreach(glob($root.'/api/auth/*.php') as $p){$n=basename($p);if(preg_match($api,'auth/'.$n)!==1||preg_match($auth,$n)!==1)throw new RuntimeException('Legacy auth exposed');}
 foreach(['admin/artworks.php/extra','studio.php.bak','unknown.php','admin/unknown.php','auth/signup.php'] as $n)if(preg_match($api,$n)!==1)throw new RuntimeException('Unreviewed path');
+$rootRules=file_get_contents($root.'/.htaccess');
+if(!preg_match('/^\s*RewriteRule\s+(\S+)\s+-\s+\[F,END,NC\]$/m',$rootRules,$m))throw new RuntimeException('Missing private directory HTTP guard');
+foreach(['.git/config','.github/workflows/source-quality.yml','app/bootstrap.php','docs/LAUNCH_TODO.md','database/007_guest_requests.sql','ops/deployment_expectations.py','tests/http_artwork_contract.php','README.md','.gitignore'] as $path)if(preg_match('~'.$m[1].'~iD',$path)!==1)throw new RuntimeException('Unprotected internal path');
+foreach(['index.html','studio.js','api/studio.php','studio-admin/index.php','assets/branding/01-minimal-pencil-black.svg'] as $path)if(preg_match('~'.$m[1].'~iD',$path)!==0)throw new RuntimeException('Public route blocked');
+if(!str_contains($rootRules,"frame-ancestors 'none'")||!str_contains($rootRules,"script-src 'self' https://challenges.cloudflare.com"))throw new RuntimeException('Missing public CSP');
 echo "V2_APACHE_ROUTE_CONTRACT=PASS\n";

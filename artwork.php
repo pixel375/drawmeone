@@ -124,7 +124,7 @@ header('Referrer-Policy: strict-origin-when-cross-origin');
 <link rel="canonical" href="<?= dmo_artwork_page_escape($canonical) ?>">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta name="theme-color" content="#141318">
-<script src="/public-theme.js?v=5"></script>
+<script src="/public-theme.js?v=6"></script>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Draw Me One">
 <meta property="og:title" content="<?= dmo_artwork_page_escape($title) ?>">

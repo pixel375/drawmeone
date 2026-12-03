@@ -6,7 +6,7 @@ import re
 DEPLOYMENT_FILES = [
     "index.html","styles.css","studio.js","privacy.php","commission-terms.php","favicon.svg",
     "portfolio.php","artwork.php","sitemap.php","robots.txt","public-theme.js",
-    ".htaccess","api/.htaccess","api/admin/.htaccess","api/auth/.htaccess",
+    ".htaccess","api/.htaccess","api/admin/.htaccess","api/auth/.htaccess","app/.htaccess","docs/.htaccess","ops/.htaccess","tests/.htaccess","database/.htaccess",
     "studio-admin/index.php","studio-admin/panel.css","studio-admin/panel.js",
     "app/studio-v2.php","api/studio.php","api/admin/studio.php","app/guest-requests.php","api/guest-request.php","api/admin/guest-requests.php","app/cli-migrate-guest.php","database/007_guest_requests.sql",
     "api/portfolio.php","api/artwork.php","api/admin/artworks.php","api/admin/artwork-upload.php",
